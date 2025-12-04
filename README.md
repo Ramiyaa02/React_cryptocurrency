@@ -1,16 +1,148 @@
-# React + Vite
+🚀 CryptoTracker – Real-Time Cryptocurrency Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CryptoTracker is a responsive, feature-rich React application that displays live cryptocurrency data using the CoinGecko API.
+It includes advanced features such as search, sorting, filters, pagination, favorites, dark mode, auto-refresh, and a full details panel for searched coins.
 
-Currently, two official plugins are available:
+📌 Features
+🔍 Search & Detailed View
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Live search by name or symbol
 
-## React Compiler
+Displays a details card showing full information for the searched coin
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+📊 Full Cryptocurrency Table
 
-## Expanding the ESLint configuration
+100+ top cryptocurrencies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Columns include: Rank, Price, Market Cap, Supply, Volume, and 24h Change
+
+Clickable sort on all major columns
+
+Highlight trends with color-coded price changes
+
+🎛 Filters
+
+Price range filter
+
+Market cap filter
+
+Rows per page
+
+⭐ Favorites
+
+Mark any coin as a favorite
+
+Option to show favorites only
+
+Saved automatically in localStorage
+
+🌗 Light / Dark Theme
+
+Beautiful UI with smooth transitions
+
+Theme preference stored in localStorage
+
+🔁 Auto-Refresh
+
+Refresh data every 30s, 60s, or 120s
+
+Toggle on/off anytime
+
+📅 Pagination
+
+Choose 10 / 25 / 50 / 100 rows per page
+
+Easily navigate between pages
+
+⚡ Real-Time API Powered
+
+Uses CoinGecko public API
+
+Live price updates
+
+Displays last updated timestamp
+
+🛠 Tech Stack
+Technology	Purpose
+React + Vite / CRA	UI framework
+Axios	API requests
+CoinGecko API	Crypto market data
+CSS3	UI styling and theming
+LocalStorage	Persist favorites & theme
+📂 Folder Structure
+CryptoTracker/
+ ├── src/
+ │   ├── App.jsx
+ │   ├── App.css
+ │   ├── main.jsx
+ │   └── components/
+ │        └── (optional reusable components)
+ ├── public/
+ ├── package.json
+ ├── README.md
+ └── vite.config.js / webpack config
+
+⚙️ Installation & Setup
+1️⃣ Clone the repository
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+
+2️⃣ Install dependencies
+npm install
+
+3️⃣ Run the development server
+npm run dev
+
+4️⃣ Build for production
+npm run build
+
+5️⃣ Preview production build (optional)
+npm run preview
+
+🌍 API Reference (CoinGecko)
+
+This project uses:
+
+https://api.coingecko.com/api/v3/coins/markets
+
+
+With parameters:
+
+vs_currency
+
+order
+
+per_page
+
+page
+
+price_change_percentage
+
+🚧 Known Limitations
+
+CoinGecko rate limits may throttle too frequent API refreshes.
+
+Data accuracy depends entirely on CoinGecko’s API updates.
+
+Some exotic coins may not appear in the top 100 list.
+
+📌 Future Improvements
+
+✔ Add chart visualization (price history graph)
+✔ Add multi-currency comparisons
+✔ Add watchlist page
+✔ Add export to CSV / Excel
+✔ Add WebSocket real-time updates
+
+🤝 Contributing
+
+Contributions are welcome!
+Feel free to open an issue or submit a pull request.
+
+📜 License
+
+This project is completely open source under the MIT License.
+
+⭐ Show Your Support
+
+If you like this project, please give it a ⭐ on GitHub — it helps a lot!
